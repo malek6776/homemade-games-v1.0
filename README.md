@@ -11,5 +11,5 @@ Welcome to my very first coding project! This repository features two homemade 3
 * **v2.0 (Next Milestone):** Upgrade the 3D graphics and package the games into mobile APKs so they can run on phones.
 
 ## 💬 Feedback & Support
-Since this is my first time coding, I am learning as I go! Feel free to star the repo, share tips, or leave words of encouragement to help me improve the games over time.
+Since this is my first time coding, I am learning as I go! Feel free to star the repo, share tips, or leave words of encouragement to help me improve the games over time.!
 
